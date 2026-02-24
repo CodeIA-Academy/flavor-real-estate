@@ -1,0 +1,20 @@
+{
+    "name": "sn4p/flavor-real-estate",
+    "description": "Plugin de gestión inmobiliaria para WordPress",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "sn4p.dev",
+            "homepage": "https://sn4p.dev"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Flavor\\RealEstate\\": "includes/"
+        }
+    }
+}
